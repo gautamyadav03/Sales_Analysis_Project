@@ -37,7 +37,7 @@ Northwind (a trading company) wants to understand:
      - Total Orders → **830**
      - Customer Count → **91**
      - Total Quantity → **51K**
-     - Sales YoY Growth → **68%**
+     - Sales YoY Growth → **75.76%**
    - Designed slicers for dynamic filtering (Year, Category, Country)  
    - Added trend analysis (Sales & Orders over time)
 
