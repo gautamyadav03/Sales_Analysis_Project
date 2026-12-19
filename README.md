@@ -25,7 +25,7 @@ Northwind (a trading company) wants to understand:
 1. **Data Cleaning & Preparation**
    - Removed duplicates and null values using SQL  
    - Standardized columns for consistency  
-   - Merged 8+ related tables (Orders, Customers, Employees, Products, Suppliers, Shippers, Categories, Regions)
+   - Merged 8+ related tables/columns (Orders, Customers, Employees, Products, Suppliers, Shippers, Categories, Regions) in Excel
 
 2. **Data Modeling**
    - Built relationships between fact and dimension tables  
